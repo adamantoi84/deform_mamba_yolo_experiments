@@ -1,0 +1,15 @@
+{
+  "title": "Deformable scanning in Mamba-YOLO for radiographic weld defect detection: code, configurations, and per-seed results",
+  "upload_type": "software",
+  "description": "<p>Code, model configurations, notebooks, per-seed results and analysis scripts for the paper \"A Capacity-Matched Evaluation of DefMamba-Style Deformable Scanning in Mamba-YOLO for Radiographic Weld Defect Detection\". The folder <code>revision/</code> holds the material of the revised paper, including the official DefMamba module, controls and ablations with seven seeds per model, and the scripts that recompute the reported statistics. The other folders hold the material of the original submission, including the scripts that split and tile SWRD. The datasets themselves are not included.</p>",
+  "creators": [
+    {"name": "Beny", "affiliation": "Dinamika Bangsa University; Satya Wacana Christian University"},
+    {"name": "Hendry", "affiliation": "Satya Wacana Christian University"},
+    {"name": "Timotius, Ivanna K.", "affiliation": "Satya Wacana Christian University"},
+    {"name": "Kristianto, Budhi", "affiliation": "Satya Wacana Christian University"}
+  ],
+  "license": "agpl-3.0-only",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": ["deformable scanning", "state-space models", "weld defect detection", "X-ray radiography"]
+}
