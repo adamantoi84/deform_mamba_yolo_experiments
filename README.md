@@ -158,6 +158,10 @@ deformable runs are not bit-exactly reproducible even with a fixed seed.
 
 Both datasets are subject to the terms of their authors.
 
+## Use of AI
+
+Claude (Anthropic) assisted with the code and documentation in this repository; the authors reviewed them.
+
 ## License
 
 The code is derived from Mamba-YOLO and Ultralytics, both under the GNU Affero General Public License v3.0, and is
