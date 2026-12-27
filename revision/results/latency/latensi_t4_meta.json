@@ -1,0 +1,75 @@
+{
+ "gpu": "Tesla T4",
+ "compute_capability": "(7, 5)",
+ "torch": "2.14.1+cu130",
+ "python": "3.13.18",
+ "imgsz": 640,
+ "batch": 1,
+ "nc": 8,
+ "precision": "FP32",
+ "warmup": 50,
+ "repeat": 300,
+ "fase": "5c",
+ "run": 2,
+ "pemanasan_detik": 180,
+ "pemanasan": {
+  "detik": 180.0,
+  "iterasi": 6786
+ },
+ "batas_sah": 0.05,
+ "rasio_b2_p2_p1": 0.9990575389555358,
+ "sesi_sah": true,
+ "urutan_putaran1": [
+  "B2",
+  "BB-Deep",
+  "BB-Early",
+  "BB-Late-Alt",
+  "BB-Late",
+  "NeckOnly",
+  "BackboneOnly",
+  "P1",
+  "G1"
+ ],
+ "profil_varian": [
+  "B2",
+  "P1",
+  "G1"
+ ],
+ "profil_iter": 20,
+ "mamba_yolo_commit": "51f7be9bd5ab907b6f7d2c91bb71ca5a4be063aa",
+ "deform_ss2d_sha256": "675445871a2e4d55400175ef5f6fda83c90ece651bf818e3f54481bc14a6d9aa",
+ "paper2_patch_sha256": "ee163d3a629ab886d46c0efe39bf652e3980bb0354019cc61cb1ba677791d5a6",
+ "yaml_sha256": {
+  "Mamba-YOLO-T.yaml": "c8d26b4270ee2130d0cf0debef7f511bc6260e5d397983d4c69cabe54aedf44e",
+  "DeMamba-YOLO-T-bb-deep.yaml": "35c051926c2edc0bc39274fdc34bb8f06ef025275eb911cea005d2128a1b8b2e",
+  "DeMamba-YOLO-T-bb-early.yaml": "00165e07877ce35bbf3d8515622e752eb0138c08dac3c211c546b6b51cd0980d",
+  "DeMamba-YOLO-T-bb-late-alt.yaml": "5c7cb16a8951c09661a5da9f7af4df8ad637841c77a1ec000c7fef9de028ee7c",
+  "DeMamba-YOLO-T-bb-late.yaml": "c41900c70aa1205af286c8bf152bc9c44c76bce42824ed5d05a1bc18d0760843",
+  "DeMamba-YOLO-T-neck-only.yaml": "708d3bb5777b013e825c3fe109e388185ca0f8227b48d6b42f601ba43390fbcb",
+  "DeMamba-YOLO-T-backbone-only.yaml": "425d73864199d9c86d148cf6a4eac7cedc38583d05bc7eea339874f917f30564",
+  "DeMamba-YOLO-T.yaml": "9c73c5fb30d5e9f227b3eba058be812a1ef9b5ae5b5ff1fe01145ea546db9cec",
+  "DeMamba-YOLO-T-d1-g1.yaml": "d134ba47d2ae88c6817695531c2a8facfc4eeee6a9b80921d8e407213cd6c9e6"
+ },
+ "torch_cuda": "13.0",
+ "cudnn": 92400,
+ "seed": 0,
+ "kernel": {
+  "tag": "core_sm75_torch2.14.1_cu130_py313",
+  "arch": "sm_75",
+  "sumber": "cache Drive selective_scan-0.0.2-cp313-cp313-linux_x86_64.whl",
+  "galat": [],
+  "uji": "galat_relatif_maks=4.12e-05 bwd_finite=True",
+  "pip_e": "ok"
+ },
+ "nvidia_smi": {
+  "awal": "name, driver_version, pstate, clocks.current.sm [MHz], clocks.max.sm [MHz], clocks.current.memory [MHz], temperature.gpu, power.draw [W], power.limit [W]\nTesla T4, 580.82.07, P8, 300 MHz, 1590 MHz, 405 MHz, 52, 9.86 W, 70.00 W",
+  "sebelum_pemanasan": "name, driver_version, pstate, clocks.current.sm [MHz], clocks.max.sm [MHz], clocks.current.memory [MHz], temperature.gpu, power.draw [W], power.limit [W]\nTesla T4, 580.82.07, P0, 585 MHz, 1590 MHz, 5000 MHz, 52, 27.93 W, 70.00 W",
+  "sesudah_pemanasan": "name, driver_version, pstate, clocks.current.sm [MHz], clocks.max.sm [MHz], clocks.current.memory [MHz], temperature.gpu, power.draw [W], power.limit [W]\nTesla T4, 580.82.07, P0, 1530 MHz, 1590 MHz, 5000 MHz, 77, 41.85 W, 70.00 W",
+  "sesudah_ukur": "name, driver_version, pstate, clocks.current.sm [MHz], clocks.max.sm [MHz], clocks.current.memory [MHz], temperature.gpu, power.draw [W], power.limit [W]\nTesla T4, 580.82.07, P0, 1545 MHz, 1590 MHz, 5000 MHz, 76, 56.69 W, 70.00 W",
+  "akhir": "name, driver_version, pstate, clocks.current.sm [MHz], clocks.max.sm [MHz], clocks.current.memory [MHz], temperature.gpu, power.draw [W], power.limit [W]\nTesla T4, 580.82.07, P0, 585 MHz, 1590 MHz, 5000 MHz, 72, 31.29 W, 70.00 W"
+ },
+ "profil_galat": {},
+ "izinkan_bukan_t4": false,
+ "ukuran_utama": "rerata median putaran 1 dan 2",
+ "waktu_utc": "2026-12-21T04:27:51Z"
+}

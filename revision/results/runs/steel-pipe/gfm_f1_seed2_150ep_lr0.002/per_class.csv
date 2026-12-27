@@ -1,0 +1,10 @@
+dataset,model,seed,ulang,status_latih,deform_sha16,gpu,platform,ckpt_path,class,class_naskah,mAP50_95,mAP50,precision,recall
+steelpipe_gfm_d1,F1,2,1,KOLAPS,675445871a2e4d55,NVIDIA RTX PRO 6000 Blackwell Server Edition,molab,/marimo/p2gf_output/output/gfm_f1_seed2_150ep_lr0.002/weights/best.pt,ALL,ALL,0.0022906297990014776,0.006650368464159357,0.00011211104033331253,0.13671763869132292
+steelpipe_gfm_d1,F1,2,1,KOLAPS,675445871a2e4d55,NVIDIA RTX PRO 6000 Blackwell Server Edition,molab,/marimo/p2gf_output/output/gfm_f1_seed2_150ep_lr0.002/weights/best.pt,air-hole,air-hole,0.0,0.0,0.0,0.0
+steelpipe_gfm_d1,F1,2,1,KOLAPS,675445871a2e4d55,NVIDIA RTX PRO 6000 Blackwell Server Edition,molab,/marimo/p2gf_output/output/gfm_f1_seed2_150ep_lr0.002/weights/best.pt,bite-edge,bite-edge,0.0,0.0,0.0,0.0
+steelpipe_gfm_d1,F1,2,1,KOLAPS,675445871a2e4d55,NVIDIA RTX PRO 6000 Blackwell Server Edition,molab,/marimo/p2gf_output/output/gfm_f1_seed2_150ep_lr0.002/weights/best.pt,broken-arc,broken-arc,0.007592806073200056,0.02425387650194245,0.0004050457123018169,0.6621621621621622
+steelpipe_gfm_d1,F1,2,1,KOLAPS,675445871a2e4d55,NVIDIA RTX PRO 6000 Blackwell Server Edition,molab,/marimo/p2gf_output/output/gfm_f1_seed2_150ep_lr0.002/weights/best.pt,crack,crack,0.0,0.0,0.0,0.0
+steelpipe_gfm_d1,F1,2,1,KOLAPS,675445871a2e4d55,NVIDIA RTX PRO 6000 Blackwell Server Edition,molab,/marimo/p2gf_output/output/gfm_f1_seed2_150ep_lr0.002/weights/best.pt,dense-gas-hole,hollow-bead,0.0,0.0,0.0,0.0
+steelpipe_gfm_d1,F1,2,1,KOLAPS,675445871a2e4d55,NVIDIA RTX PRO 6000 Blackwell Server Edition,molab,/marimo/p2gf_output/output/gfm_f1_seed2_150ep_lr0.002/weights/best.pt,non-fusion,overlap,0.0,0.0,0.0,0.0
+steelpipe_gfm_d1,F1,2,1,KOLAPS,675445871a2e4d55,NVIDIA RTX PRO 6000 Blackwell Server Edition,molab,/marimo/p2gf_output/output/gfm_f1_seed2_150ep_lr0.002/weights/best.pt,slag-inclusion,slag-inclusion,0.0,0.0,0.0,0.0
+steelpipe_gfm_d1,F1,2,1,KOLAPS,675445871a2e4d55,NVIDIA RTX PRO 6000 Blackwell Server Edition,molab,/marimo/p2gf_output/output/gfm_f1_seed2_150ep_lr0.002/weights/best.pt,unfused-hole,unfused,0.010732232318811766,0.02894907121133241,0.0004918426103646833,0.43157894736842106

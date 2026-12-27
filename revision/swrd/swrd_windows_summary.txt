@@ -1,0 +1,14 @@
+swrd_tiles_v4_acak: split = acak per jendela 9:1 (protokol paper)
+train: tile 10444 (positif 5222, negatif 5222); film berbeda 3053, maks tile/film 44; batch berbeda 76, batch terbesar 4.5%; negatif ber-pseudo-defect 7.0%; tile vertikal 873; piksel dari mentah (crop tanpa citra) 400
+   objek UTUH (kotak penuh di tile) per kelas: porosity 2500/3201 (78%), inclusion 811/1216 (67%), crack 170/972 (17%), undercut 211/740 (29%), lack_of_fusion 112/942 (12%), lack_of_penetration 14/902 (2%)
+   objek per kelas: porosity 3201, inclusion 1216, crack 972, undercut 740, lack_of_fusion 942, lack_of_penetration 902 | tile per kelas: porosity 1734, inclusion 927, crack 915, undercut 718, lack_of_fusion 918, lack_of_penetration 900
+   FILM per kelas: porosity 1025, inclusion 501, crack 484, undercut 112, lack_of_fusion 255, lack_of_penetration 288
+   sisi tile min/median/maks: 82/345/809
+val: tile 1160 (positif 580, negatif 580); film berbeda 949, maks tile/film 5; batch berbeda 74, batch terbesar 4.5%; negatif ber-pseudo-defect 4.8%; tile vertikal 88; piksel dari mentah (crop tanpa citra) 39
+   objek UTUH (kotak penuh di tile) per kelas: porosity 299/363 (82%), inclusion 80/127 (63%), crack 21/116 (18%), undercut 27/87 (31%), lack_of_fusion 13/106 (12%), lack_of_penetration 2/119 (2%)
+   objek per kelas: porosity 363, inclusion 127, crack 116, undercut 87, lack_of_fusion 106, lack_of_penetration 119 | tile per kelas: porosity 192, inclusion 94, crack 106, undercut 84, lack_of_fusion 103, lack_of_penetration 119
+   FILM per kelas: porosity 179, inclusion 88, crack 96, undercut 54, lack_of_fusion 77, lack_of_penetration 96
+   sisi tile min/median/maks: 153/345/776
+   KEBOCORAN (sengaja, = paper): film val yang juga ada di train 883/949; tile val yang filmnya ada di train 1086/1160
+{"crop_resmi_tanpa_pasangan": 0, "焊缝_mentah_tanpa_crop_resmi": 2, "crop_dipakai_citra_resmi": 4420, "crop_horizontal": 3358, "jendela": 553349, "ambigu": 30801, "tercemar": 284, "cacat_mentah_tak_berlabel_resmi": 332, "pos_ok": 73444, "neg_ok": 436257, "crop_vertikal": 1252, "kotak_resmi_degenerat_diabaikan": 44, "crop_dipakai_dari_mentah": 190}
+versi paper v6 -> v7 (SWRD v4): jendela persegi floor(sisi pendek/2), overlap 50% + rata-ujung; SEIMBANG maks 1000 jendela positif per strata kelas terlangka; seed 2026; split acak 9:1 berstrata pos/neg (seed 2049); positif tersedia 73444, negatif tersedia 436257; strata {"undercut": [802, 802], "lack_of_fusion": [1000, 5126], "inclusion": [1000, 5319], "crack": [1000, 9755], "lack_of_penetration": [1000, 16892], "porosity": [1000, 35550]}

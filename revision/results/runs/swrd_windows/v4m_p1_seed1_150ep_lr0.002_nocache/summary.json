@@ -1,0 +1,175 @@
+{
+  "run": "v4m_p1_seed1_150ep_lr0.002_nocache",
+  "model": "P1",
+  "seed": 1,
+  "run_mode": "studi",
+  "resep": "studi",
+  "ulang": 1,
+  "protokol": "swrd_v4_acak",
+  "config": "DeMamba-YOLO-T.yaml",
+  "status": "selesai",
+  "amp_efektif": true,
+  "optimizer": "SGD",
+  "lr0": 0.002,
+  "cache": false,
+  "epochs": 150,
+  "imgsz": 640,
+  "env": {
+    "platform": "molab",
+    "repo_commit": "51f7be9bd5ab907b6f7d2c91bb71ca5a4be063aa",
+    "repo_via": "git",
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "gpu_cap": "sm_120",
+    "kernel": "build (conda-nvidia 12.8, sm_120)",
+    "kernel_uji": "galat_relatif_maks=4.12e-05 bwd_finite=True",
+    "python": "3.13.11",
+    "ultralytics": "8.2.29",
+    "workers": 8,
+    "tf32": [
+      false,
+      false
+    ]
+  },
+  "data": {
+    "url": "kaggle:benyxu/swrd-v4-balance versi 1",
+    "zip_sha256": "1db96645561e9c289337f8ce7381988cbdb0f8d82d75998c6b9746403bfc8e46",
+    "zip_bytes": 1031438188,
+    "versi": 1,
+    "tripwire": {
+      "train": {
+        "citra": 10444,
+        "positif": 5222,
+        "kotak": [
+          3201,
+          1216,
+          972,
+          740,
+          942,
+          902
+        ],
+        "sisi_panjang_kurang_dari_imgsz": 10362,
+        "faktor_upscale_median": 1.855,
+        "faktor_upscale_maks": 7.805
+      },
+      "val": {
+        "citra": 1160,
+        "positif": 580,
+        "kotak": [
+          363,
+          127,
+          116,
+          87,
+          106,
+          119
+        ],
+        "sisi_panjang_kurang_dari_imgsz": 1154,
+        "faktor_upscale_median": 1.855,
+        "faktor_upscale_maks": 4.183
+      }
+    },
+    "sidik_isi": "3b24696b9c05bc7a38e9f49ba8652de7fb37f30505e31b76b3d1f5b139ddafc2",
+    "berkas": 23208,
+    "akar": "/tmp/dsfm_data/swrd_v4/isi",
+    "protokol": "swrd_v4_acak"
+  },
+  "patch": [
+    "OK 1.1",
+    "OK 1.2",
+    "OK 1.3",
+    "OK 1.4",
+    "~ 2.1: skip",
+    "OK NP-1",
+    "OK NP-2",
+    "OK NP-3a",
+    "OK NP-3b",
+    "OK NP-4",
+    "OK 3.1",
+    "OK 3.2",
+    "OK 3.3",
+    "OK 4.1",
+    "OK 4.2",
+    "OK 5.1",
+    "OK 6.1",
+    "- 7.1 tidak perlu (os.cpu_count() 20 >= 8 worker)"
+  ],
+  "deform_sha256": "675445871a2e4d55400175ef5f6fda83c90ece651bf818e3f54481bc14a6d9aa",
+  "yaml_sha256": "9c73c5fb30d5e9f227b3eba058be812a1ef9b5ae5b5ff1fe01145ea546db9cec",
+  "preflight": {
+    "params": 5930869,
+    "ndef": 10,
+    "noproj": 0,
+    "regresi_p1": [
+      5930869,
+      10,
+      0,
+      10
+    ],
+    "params_nc6": {
+      "B2": 5986522,
+      "P1": 5930479
+    },
+    "selisih_p1_b2_nc6": -0.00936,
+    "gridfix_uji": {
+      "ref_grid_linspace": true,
+      "path_ref_linspace": true,
+      "offset0_identitas_raster": true
+    },
+    "start_method": "spawn",
+    "cpu": 20,
+    "worker_train": 8,
+    "worker_val": 16,
+    "cache_gib": {
+      "train": 11.95,
+      "val": 1.33
+    },
+    "ram_perlu_gib": 155.7,
+    "ram_tersedia_gib": 158.0,
+    "ram_aturan": "tanpa cache: tersedia >= 24 GiB"
+  },
+  "gerbang_run": false,
+  "gerbang": {
+    "run": "v4m_b2_seed1_150ep_lr0.002_nocache",
+    "model": "B2",
+    "seed": "1",
+    "resep": "studi",
+    "dataset": "swrdv4acak_150ep_lr0.002_nocache",
+    "train_mAP50_95": "0.425543",
+    "ambang": "0.3",
+    "keputusan": "LOLOS",
+    "status_latih": "sehat_ab",
+    "waktu": "2026-11-29 09:11:44 UTC"
+  },
+  "latih_sesi_ini": {
+    "worker_latih": 8,
+    "cache_dataset": null,
+    "citra_di_cache": 0,
+    "citra_latih": 10444,
+    "buffer_mosaic": 0
+  },
+  "status_latih": "sehat_ab",
+  "loss_nan": false,
+  "rasio_b_ep140": 1.001,
+  "rasio_c_ep140": null,
+  "epoch_tercatat": 150,
+  "epoch_ganda": 0,
+  "ep_ref": 140,
+  "rasio_b_epref": 1.001,
+  "rasio_c_epref": null,
+  "acuan_c_b2v4": null,
+  "cls_loss_epref": 1.8595,
+  "epoch_terakhir": 150,
+  "epoch_terbaik": 150,
+  "G5_epoch_val_kolaps": [],
+  "G5_jumlah": 0,
+  "mAP50_95": 0.2970428174331058,
+  "mAP50": 0.5633051880882248,
+  "precision": 0.5660171282892816,
+  "recall": 0.5293848745204891,
+  "selisih_vs_final_eval": 3.312830668028566e-05,
+  "delta_vs_b2": -0.020097546278903422,
+  "delta50_vs_b2": -0.025009590591350883,
+  "train_mAP50_95": 0.38328865526830996,
+  "train_mAP50": 0.6697496841147318
+}

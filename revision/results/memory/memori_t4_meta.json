@@ -1,0 +1,30 @@
+{
+ "gpu": "Tesla T4",
+ "torch": "2.14.1+cu130",
+ "torch_cuda": "13.0",
+ "cudnn": 92400,
+ "imgsz": 640,
+ "batch": 1,
+ "nc": 8,
+ "precision": "FP32",
+ "ulangan": 3,
+ "iter_buang": 10,
+ "iter_ukur": 10,
+ "seed": 0,
+ "mamba_yolo_commit": "51f7be9bd5ab907b6f7d2c91bb71ca5a4be063aa",
+ "deform_ss2d_sha256": "675445871a2e4d55400175ef5f6fda83c90ece651bf818e3f54481bc14a6d9aa",
+ "paper2_patch_sha256": "ee163d3a629ab886d46c0efe39bf652e3980bb0354019cc61cb1ba677791d5a6",
+ "kernel": {
+  "tag": "core_sm75_torch2.14.1_cu130_py313",
+  "arch": "sm_75",
+  "sumber": "cache Drive selective_scan-0.0.2-cp313-cp313-linux_x86_64.whl",
+  "galat": [],
+  "uji": "galat_relatif_maks=4.12e-05 bwd_finite=True",
+  "pip_e": "ok"
+ },
+ "nvidia_smi": {
+  "awal": "name, driver_version, pstate, clocks.current.sm [MHz], clocks.max.sm [MHz], clocks.current.memory [MHz], temperature.gpu, power.draw [W], power.limit [W]\nTesla T4, 580.82.07, P8, 300 MHz, 1590 MHz, 405 MHz, 32, 9.75 W, 70.00 W"
+ },
+ "izinkan_bukan_t4": false,
+ "waktu_utc": "2026-12-23T00:40:27Z"
+}

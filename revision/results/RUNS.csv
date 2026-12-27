@@ -1,0 +1,174 @@
+dataset,run,model,configuration,seed,repeat,optimizer,lr0,epochs,outcome,best_epoch,mAP50_95,mAP50,precision,recall,params,code_sha256,yaml_sha256
+steel-pipe,gfm_b2_seed1_150ep_lr0.002,B2,SS2D baseline,1,1,SGD,0.002,150,trained,150,0.565022,0.902825,0.85977,0.856514,5986912,675445871a2e4d55,c8d26b4270ee2130
+steel-pipe,gfm_b2_seed2_150ep_lr0.002,B2,SS2D baseline,2,1,SGD,0.002,150,trained,150,0.597345,0.939224,0.897193,0.901375,5986912,675445871a2e4d55,c8d26b4270ee2130
+steel-pipe,gfm_b2_seed3_150ep_lr0.002,B2,SS2D baseline,3,1,SGD,0.002,150,trained,146,0.565392,0.906542,0.88584,0.868586,5986912,675445871a2e4d55,c8d26b4270ee2130
+steel-pipe,gfm_b2_seed4_150ep_lr0.002,B2,SS2D baseline,4,1,SGD,0.002,150,trained,149,0.583779,0.926787,0.891174,0.90257,5986912,675445871a2e4d55,c8d26b4270ee2130
+steel-pipe,gfm_b2_seed5_150ep_lr0.002,B2,SS2D baseline,5,1,SGD,0.002,150,trained,150,0.539268,0.866795,0.819591,0.85643,5986912,675445871a2e4d55,c8d26b4270ee2130
+steel-pipe,gfm_b2_seed6_150ep_lr0.002,B2,SS2D baseline,6,1,SGD,0.002,150,trained,150,0.571629,0.906914,0.848214,0.889321,5986912,675445871a2e4d55,c8d26b4270ee2130
+steel-pipe,gfm_b2_seed7_150ep_lr0.002,B2,SS2D baseline,7,1,SGD,0.002,150,trained,149,0.601351,0.934853,0.899408,0.911667,5986912,675445871a2e4d55,c8d26b4270ee2130
+steel-pipe,gfm_b2_seed1_150ep_lr0.002_ulang2,B2,SS2D baseline,1,2,SGD,0.002,150,trained,150,0.572128,0.912308,0.897402,0.880232,5986912,675445871a2e4d55,c8d26b4270ee2130
+steel-pipe,gfm_b2_seed1_150ep_lr0.002_ulang3,B2,SS2D baseline,1,3,SGD,0.002,150,trained,147,0.575422,0.906539,0.878387,0.868295,5986912,675445871a2e4d55,c8d26b4270ee2130
+steel-pipe,gfm_b2_seed1_150ep_lr0.005,B2,SS2D baseline,1,1,SGD,0.005,150,trained,149,0.640738,0.96386,0.952899,0.917806,5986912,675445871a2e4d55,c8d26b4270ee2130
+steel-pipe,gfm_b2_seed2_150ep_lr0.005,B2,SS2D baseline,2,1,SGD,0.005,150,trained,148,0.653394,0.966651,0.941699,0.931743,5986912,675445871a2e4d55,c8d26b4270ee2130
+steel-pipe,gfm_b2_seed3_150ep_lr0.005,B2,SS2D baseline,3,1,SGD,0.005,150,trained,147,0.653679,0.977337,0.937969,0.935333,5986912,675445871a2e4d55,c8d26b4270ee2130
+steel-pipe,gfm_b2_seed4_150ep_lr0.005,B2,SS2D baseline,4,1,SGD,0.005,150,trained,150,0.6495,0.969125,0.938882,0.921407,5986912,675445871a2e4d55,c8d26b4270ee2130
+steel-pipe,gfm_b2_seed5_150ep_lr0.005,B2,SS2D baseline,5,1,SGD,0.005,150,trained,150,0.657589,0.974753,0.955924,0.938282,5986912,675445871a2e4d55,c8d26b4270ee2130
+steel-pipe,gfm_b2_seed6_150ep_lr0.005,B2,SS2D baseline,6,1,SGD,0.005,150,trained,149,0.63193,0.95489,0.939712,0.926201,5986912,675445871a2e4d55,c8d26b4270ee2130
+steel-pipe,gfm_b2_seed7_150ep_lr0.005,B2,SS2D baseline,7,1,SGD,0.005,150,trained,150,0.655835,0.96826,0.9481,0.922117,5986912,675445871a2e4d55,c8d26b4270ee2130
+steel-pipe,gfm_b2_seed1_150ep_lr0.01,B2,SS2D baseline,1,1,SGD,0.01,150,trained,150,0.680529,0.974498,0.951092,0.945453,5986912,675445871a2e4d55,c8d26b4270ee2130
+steel-pipe,gfm_b2_seed2_150ep_lr0.01,B2,SS2D baseline,2,1,SGD,0.01,150,trained,148,0.671955,0.976642,0.953112,0.948079,5986912,675445871a2e4d55,c8d26b4270ee2130
+steel-pipe,gfm_b2_seed3_150ep_lr0.01,B2,SS2D baseline,3,1,SGD,0.01,150,trained,149,0.665546,0.976171,0.949013,0.955008,5986912,675445871a2e4d55,c8d26b4270ee2130
+steel-pipe,gfm_b2_seed4_150ep_lr0.01,B2,SS2D baseline,4,1,SGD,0.01,150,trained,150,0.679879,0.981757,0.940608,0.965088,5986912,675445871a2e4d55,c8d26b4270ee2130
+steel-pipe,gfm_b2_seed5_150ep_lr0.01,B2,SS2D baseline,5,1,SGD,0.01,150,trained,149,0.6869,0.977937,0.94589,0.946506,5986912,675445871a2e4d55,c8d26b4270ee2130
+steel-pipe,gfm_b2_seed6_150ep_lr0.01,B2,SS2D baseline,6,1,SGD,0.01,150,trained,150,0.671059,0.974026,0.948772,0.937569,5986912,675445871a2e4d55,c8d26b4270ee2130
+steel-pipe,gfm_b2_seed7_150ep_lr0.01,B2,SS2D baseline,7,1,SGD,0.01,150,trained,150,0.67995,0.979069,0.938913,0.95212,5986912,675445871a2e4d55,c8d26b4270ee2130
+steel-pipe,gfm_bb-early_seed1_150ep_lr0.002,BB-Early,"DeformSS2D, backbone early",1,1,SGD,0.002,150,trained,148,0.541437,0.894798,0.880618,0.831028,5975059,675445871a2e4d55,00165e07877ce35b
+steel-pipe,gfm_bb-early_seed2_150ep_lr0.002,BB-Early,"DeformSS2D, backbone early",2,1,SGD,0.002,150,trained,149,0.596776,0.924184,0.88972,0.888662,5975059,675445871a2e4d55,00165e07877ce35b
+steel-pipe,gfm_bb-early_seed3_150ep_lr0.002,BB-Early,"DeformSS2D, backbone early",3,1,SGD,0.002,150,trained,147,0.583487,0.915117,0.851499,0.880465,5975059,675445871a2e4d55,00165e07877ce35b
+steel-pipe,gfm_bb-early_seed4_150ep_lr0.002,BB-Early,"DeformSS2D, backbone early",4,1,SGD,0.002,150,trained,150,0.566994,0.921029,0.903903,0.857569,5975059,675445871a2e4d55,00165e07877ce35b
+steel-pipe,gfm_bb-early_seed5_150ep_lr0.002,BB-Early,"DeformSS2D, backbone early",5,1,SGD,0.002,150,trained,147,0.568781,0.902813,0.848067,0.875475,5975059,675445871a2e4d55,00165e07877ce35b
+steel-pipe,gfm_bb-early_seed6_150ep_lr0.002,BB-Early,"DeformSS2D, backbone early",6,1,SGD,0.002,150,trained,148,0.558882,0.906104,0.83613,0.866762,5975059,675445871a2e4d55,00165e07877ce35b
+steel-pipe,gfm_bb-early_seed7_150ep_lr0.002,BB-Early,"DeformSS2D, backbone early",7,1,SGD,0.002,150,trained,150,0.577688,0.907315,0.850024,0.897958,5975059,675445871a2e4d55,00165e07877ce35b
+steel-pipe,gfm_bb-late_seed1_150ep_lr0.002,BB-Late,"DeformSS2D, backbone late",1,1,SGD,0.002,150,trained,149,0.549491,0.888842,0.849188,0.817309,5964057,675445871a2e4d55,c41900c70aa1205a
+steel-pipe,gfm_bb-late_seed2_150ep_lr0.002,BB-Late,"DeformSS2D, backbone late",2,1,SGD,0.002,150,trained,111,0.539145,0.883929,0.83865,0.824791,5964057,675445871a2e4d55,c41900c70aa1205a
+steel-pipe,gfm_bb-late_seed3_150ep_lr0.002,BB-Late,"DeformSS2D, backbone late",3,1,SGD,0.002,150,trained,145,0.547847,0.886729,0.860174,0.814957,5964057,675445871a2e4d55,c41900c70aa1205a
+steel-pipe,gfm_bb-late_seed4_150ep_lr0.002,BB-Late,"DeformSS2D, backbone late",4,1,SGD,0.002,150,trained,150,0.559739,0.903883,0.866147,0.880136,5964057,675445871a2e4d55,c41900c70aa1205a
+steel-pipe,gfm_bb-late_seed5_150ep_lr0.002,BB-Late,"DeformSS2D, backbone late",5,1,SGD,0.002,150,trained,150,0.562623,0.892291,0.851736,0.874843,5964057,675445871a2e4d55,c41900c70aa1205a
+steel-pipe,gfm_bb-late_seed6_150ep_lr0.002,BB-Late,"DeformSS2D, backbone late",6,1,SGD,0.002,150,trained,150,0.552301,0.8953,0.845737,0.85232,5964057,675445871a2e4d55,c41900c70aa1205a
+steel-pipe,gfm_bb-late_seed7_150ep_lr0.002,BB-Late,"DeformSS2D, backbone late",7,1,SGD,0.002,150,trained,150,0.564899,0.915901,0.866478,0.888985,5964057,675445871a2e4d55,c41900c70aa1205a
+steel-pipe,gfm_bb-late-alt_seed1_150ep_lr0.002,BB-Late-Alt,"DeformSS2D, backbone late, interleaved",1,1,SGD,0.002,150,trained,150,0.581481,0.905478,0.874105,0.86402,5972944,675445871a2e4d55,5c7cb16a8951c096
+steel-pipe,gfm_bb-late-alt_seed2_150ep_lr0.002,BB-Late-Alt,"DeformSS2D, backbone late, interleaved",2,1,SGD,0.002,150,trained,150,0.592282,0.93585,0.870245,0.902413,5972944,675445871a2e4d55,5c7cb16a8951c096
+steel-pipe,gfm_bb-late-alt_seed3_150ep_lr0.002,BB-Late-Alt,"DeformSS2D, backbone late, interleaved",3,1,SGD,0.002,150,trained,150,0.554858,0.882044,0.817322,0.876602,5972944,675445871a2e4d55,5c7cb16a8951c096
+steel-pipe,gfm_bb-late-alt_seed4_150ep_lr0.002,BB-Late-Alt,"DeformSS2D, backbone late, interleaved",4,1,SGD,0.002,150,trained,150,0.603948,0.93815,0.886213,0.882172,5972944,675445871a2e4d55,5c7cb16a8951c096
+steel-pipe,gfm_bb-late-alt_seed5_150ep_lr0.002,BB-Late-Alt,"DeformSS2D, backbone late, interleaved",5,1,SGD,0.002,150,trained,148,0.554648,0.902389,0.827096,0.893001,5972944,675445871a2e4d55,5c7cb16a8951c096
+steel-pipe,gfm_bb-late-alt_seed6_150ep_lr0.002,BB-Late-Alt,"DeformSS2D, backbone late, interleaved",6,1,SGD,0.002,150,trained,150,0.573798,0.913267,0.861313,0.890883,5972944,675445871a2e4d55,5c7cb16a8951c096
+steel-pipe,gfm_bb-late-alt_seed7_150ep_lr0.002,BB-Late-Alt,"DeformSS2D, backbone late, interleaved",7,1,SGD,0.002,150,trained,150,0.601319,0.941812,0.89161,0.913459,5972944,675445871a2e4d55,5c7cb16a8951c096
+steel-pipe,gfm_backboneonly_seed1_150ep_lr0.002,BackboneOnly,"DeformSS2D, backbone only",1,1,SGD,0.002,150,trained,150,0.548176,0.900268,0.851829,0.865201,5952204,675445871a2e4d55,425d73864199d9c8
+steel-pipe,gfm_backboneonly_seed2_150ep_lr0.002,BackboneOnly,"DeformSS2D, backbone only",2,1,SGD,0.002,150,trained,146,0.587347,0.915753,0.867597,0.869906,5952204,675445871a2e4d55,425d73864199d9c8
+steel-pipe,gfm_backboneonly_seed3_150ep_lr0.002,BackboneOnly,"DeformSS2D, backbone only",3,1,SGD,0.002,150,trained,145,0.570151,0.902185,0.881743,0.838766,5952204,675445871a2e4d55,425d73864199d9c8
+steel-pipe,gfm_backboneonly_seed4_150ep_lr0.002,BackboneOnly,"DeformSS2D, backbone only",4,1,SGD,0.002,150,trained,148,0.547467,0.894418,0.834666,0.897643,5952204,675445871a2e4d55,425d73864199d9c8
+steel-pipe,gfm_backboneonly_seed5_150ep_lr0.002,BackboneOnly,"DeformSS2D, backbone only",5,1,SGD,0.002,150,trained,147,0.569874,0.922208,0.862044,0.870392,5952204,675445871a2e4d55,425d73864199d9c8
+steel-pipe,gfm_backboneonly_seed6_150ep_lr0.002,BackboneOnly,"DeformSS2D, backbone only",6,1,SGD,0.002,150,collapsed,147,0.45079,0.77924,0.786145,0.758423,5952204,675445871a2e4d55,425d73864199d9c8
+steel-pipe,gfm_backboneonly_seed7_150ep_lr0.002,BackboneOnly,"DeformSS2D, backbone only",7,1,SGD,0.002,150,trained,149,0.497623,0.824332,0.780459,0.773423,5952204,675445871a2e4d55,425d73864199d9c8
+steel-pipe,gfm_e1_seed1_150ep_lr0.002,E1,Fixed-path control (K=3),1,1,SGD,0.002,150,trained,150,0.546543,0.883286,0.833381,0.852885,5930869,675445871a2e4d55,2c0827de96d0373c
+steel-pipe,gfm_e1_seed2_150ep_lr0.002,E1,Fixed-path control (K=3),2,1,SGD,0.002,150,trained,150,0.534662,0.896802,0.827882,0.86633,5930869,675445871a2e4d55,2c0827de96d0373c
+steel-pipe,gfm_e1_seed3_150ep_lr0.002,E1,Fixed-path control (K=3),3,1,SGD,0.002,150,trained,150,0.533145,0.865627,0.845181,0.823136,5930869,675445871a2e4d55,2c0827de96d0373c
+steel-pipe,gfm_e1_seed4_150ep_lr0.002,E1,Fixed-path control (K=3),4,1,SGD,0.002,150,trained,150,0.554245,0.906306,0.863123,0.845816,5930869,675445871a2e4d55,2c0827de96d0373c
+steel-pipe,gfm_e1_seed5_150ep_lr0.002,E1,Fixed-path control (K=3),5,1,SGD,0.002,150,trained,149,0.574575,0.903238,0.814712,0.859633,5930869,675445871a2e4d55,2c0827de96d0373c
+steel-pipe,gfm_e1_seed6_150ep_lr0.002,E1,Fixed-path control (K=3),6,1,SGD,0.002,150,trained,148,0.549692,0.897997,0.81771,0.868652,5930869,675445871a2e4d55,2c0827de96d0373c
+steel-pipe,gfm_e1_seed7_150ep_lr0.002,E1,Fixed-path control (K=3),7,1,SGD,0.002,150,trained,150,0.541286,0.887129,0.80223,0.860728,5930869,675445871a2e4d55,2c0827de96d0373c
+steel-pipe,gfm_e2_seed1_150ep_lr0.002,E2,Vertical-preserving control (K=4),1,1,SGD,0.002,150,trained,150,0.558181,0.895753,0.879074,0.850464,6061351,675445871a2e4d55,f3e9c3c0f15fceab
+steel-pipe,gfm_e2_seed2_150ep_lr0.002,E2,Vertical-preserving control (K=4),2,1,SGD,0.002,150,trained,150,0.57155,0.898187,0.828594,0.867332,6061351,675445871a2e4d55,f3e9c3c0f15fceab
+steel-pipe,gfm_e2_seed3_150ep_lr0.002,E2,Vertical-preserving control (K=4),3,1,SGD,0.002,150,trained,150,0.549754,0.892926,0.84153,0.867311,6061351,675445871a2e4d55,f3e9c3c0f15fceab
+steel-pipe,gfm_e2_seed4_150ep_lr0.002,E2,Vertical-preserving control (K=4),4,1,SGD,0.002,150,trained,150,0.560178,0.881169,0.829966,0.860511,6061351,675445871a2e4d55,f3e9c3c0f15fceab
+steel-pipe,gfm_e2_seed5_150ep_lr0.002,E2,Vertical-preserving control (K=4),5,1,SGD,0.002,150,trained,150,0.566291,0.905394,0.868378,0.870943,6061351,675445871a2e4d55,f3e9c3c0f15fceab
+steel-pipe,gfm_e2_seed6_150ep_lr0.002,E2,Vertical-preserving control (K=4),6,1,SGD,0.002,150,trained,71,0.443731,0.79145,0.737648,0.770163,6061351,675445871a2e4d55,f3e9c3c0f15fceab
+steel-pipe,gfm_e2_seed7_150ep_lr0.002,E2,Vertical-preserving control (K=4),7,1,SGD,0.002,150,trained,150,0.553901,0.893465,0.837452,0.872098,6061351,675445871a2e4d55,f3e9c3c0f15fceab
+steel-pipe,gfm_e3_seed1_150ep_lr0.002,E3,Additive control (K=5),1,1,SGD,0.002,150,collapsed,20,0.131004,0.31203,0.781232,0.246017,6215245,675445871a2e4d55,874b23c8f407ab37
+steel-pipe,gfm_e3_seed2_150ep_lr0.002,E3,Additive control (K=5),2,1,SGD,0.002,150,collapsed,36,0.170499,0.385654,0.596605,0.371703,6215245,675445871a2e4d55,874b23c8f407ab37
+steel-pipe,gfm_e3_seed3_150ep_lr0.002,E3,Additive control (K=5),3,1,SGD,0.002,150,trained,148,0.458223,0.799745,0.760261,0.750419,6215245,675445871a2e4d55,874b23c8f407ab37
+steel-pipe,gfm_e3_seed4_150ep_lr0.002,E3,Additive control (K=5),4,1,SGD,0.002,150,collapsed,12,0.074981,0.175791,0.9259,0.12837,6215245,675445871a2e4d55,874b23c8f407ab37
+steel-pipe,gfm_e3_seed5_150ep_lr0.002,E3,Additive control (K=5),5,1,SGD,0.002,150,collapsed,20,0.181659,0.416001,0.288354,0.432999,6215245,675445871a2e4d55,874b23c8f407ab37
+steel-pipe,gfm_e3_seed6_150ep_lr0.002,E3,Additive control (K=5),6,1,SGD,0.002,150,collapsed,13,0.129348,0.252139,0.564558,0.256302,6215245,675445871a2e4d55,874b23c8f407ab37
+steel-pipe,gfm_e3_seed7_150ep_lr0.002,E3,Additive control (K=5),7,1,SGD,0.002,150,collapsed,18,0.160459,0.356082,0.718541,0.247524,6215245,675445871a2e4d55,874b23c8f407ab37
+steel-pipe,gfm_e4a_seed1_150ep_adamw0.000833,E4a,Stabilized DeformSS2D,1,1,AdamW,0.000833,150,trained,150,0.575804,0.8959,0.859977,0.862701,5930869,675445871a2e4d55,afc33765568b3e69
+steel-pipe,gfm_e4a_seed2_150ep_adamw0.000833,E4a,Stabilized DeformSS2D,2,1,AdamW,0.000833,150,collapsed,73,0.349554,0.668378,0.584197,0.663614,5930869,675445871a2e4d55,afc33765568b3e69
+steel-pipe,gfm_e4a_seed3_150ep_adamw0.000833,E4a,Stabilized DeformSS2D,3,1,AdamW,0.000833,150,trained,150,0.574184,0.891514,0.837805,0.852774,5930869,675445871a2e4d55,afc33765568b3e69
+steel-pipe,gfm_e4a_seed4_150ep_adamw0.000833,E4a,Stabilized DeformSS2D,4,1,AdamW,0.000833,150,trained,149,0.581606,0.906618,0.8646,0.889797,5930869,675445871a2e4d55,afc33765568b3e69
+steel-pipe,gfm_e4a_seed5_150ep_adamw0.000833,E4a,Stabilized DeformSS2D,5,1,AdamW,0.000833,150,trained,150,0.52576,0.844744,0.815409,0.774176,5930869,675445871a2e4d55,afc33765568b3e69
+steel-pipe,gfm_e4a_seed6_150ep_adamw0.000833,E4a,Stabilized DeformSS2D,6,1,AdamW,0.000833,150,trained,146,0.478016,0.811509,0.878458,0.720779,5930869,675445871a2e4d55,afc33765568b3e69
+steel-pipe,gfm_e4a_seed7_150ep_adamw0.000833,E4a,Stabilized DeformSS2D,7,1,AdamW,0.000833,150,collapsed,118,0.439385,0.770104,0.692829,0.733045,5930869,675445871a2e4d55,afc33765568b3e69
+steel-pipe,gfm_e5_seed1_150ep_lr0.002,E5,"DeformSS2D, ordering offsets only",1,1,SGD,0.002,150,collapsed,150,0.481667,0.817152,0.747829,0.812999,5930869,675445871a2e4d55,f5afe445976e95af
+steel-pipe,gfm_e5_seed2_150ep_lr0.002,E5,"DeformSS2D, ordering offsets only",2,1,SGD,0.002,150,trained,147,0.5884,0.925406,0.880802,0.881383,5930869,675445871a2e4d55,f5afe445976e95af
+steel-pipe,gfm_e5_seed3_150ep_lr0.002,E5,"DeformSS2D, ordering offsets only",3,1,SGD,0.002,150,collapsed,11,0.127119,0.294661,0.79371,0.10683,5930869,675445871a2e4d55,f5afe445976e95af
+steel-pipe,gfm_e5_seed4_150ep_lr0.002,E5,"DeformSS2D, ordering offsets only",4,1,SGD,0.002,150,collapsed,22,0.182736,0.386502,0.644075,0.375416,5930869,675445871a2e4d55,f5afe445976e95af
+steel-pipe,gfm_e5_seed5_150ep_lr0.002,E5,"DeformSS2D, ordering offsets only",5,1,SGD,0.002,150,trained,150,0.567648,0.90947,0.83949,0.896186,5930869,675445871a2e4d55,f5afe445976e95af
+steel-pipe,gfm_e5_seed6_150ep_lr0.002,E5,"DeformSS2D, ordering offsets only",6,1,SGD,0.002,150,trained,149,0.550814,0.906987,0.879797,0.851409,5930869,675445871a2e4d55,f5afe445976e95af
+steel-pipe,gfm_e5_seed7_150ep_lr0.002,E5,"DeformSS2D, ordering offsets only",7,1,SGD,0.002,150,trained,145,0.522684,0.856109,0.803196,0.858795,5930869,675445871a2e4d55,f5afe445976e95af
+steel-pipe,gfm_e6_seed1_150ep_lr0.002,E6,"DeformSS2D, spatial offsets only (2 px)",1,1,SGD,0.002,150,trained,150,0.574135,0.919981,0.86932,0.877213,5930869,675445871a2e4d55,ac0ac331e99e3f21
+steel-pipe,gfm_e6_seed2_150ep_lr0.002,E6,"DeformSS2D, spatial offsets only (2 px)",2,1,SGD,0.002,150,trained,147,0.553484,0.888813,0.84666,0.832517,5930869,675445871a2e4d55,ac0ac331e99e3f21
+steel-pipe,gfm_e6_seed3_150ep_lr0.002,E6,"DeformSS2D, spatial offsets only (2 px)",3,1,SGD,0.002,150,trained,150,0.519907,0.88703,0.864204,0.864858,5930869,675445871a2e4d55,ac0ac331e99e3f21
+steel-pipe,gfm_e6_seed4_150ep_lr0.002,E6,"DeformSS2D, spatial offsets only (2 px)",4,1,SGD,0.002,150,trained,149,0.511665,0.848343,0.804784,0.830191,5930869,675445871a2e4d55,ac0ac331e99e3f21
+steel-pipe,gfm_e6_seed5_150ep_lr0.002,E6,"DeformSS2D, spatial offsets only (2 px)",5,1,SGD,0.002,150,trained,149,0.550994,0.899941,0.847219,0.856112,5930869,675445871a2e4d55,ac0ac331e99e3f21
+steel-pipe,gfm_e6_seed6_150ep_lr0.002,E6,"DeformSS2D, spatial offsets only (2 px)",6,1,SGD,0.002,150,trained,145,0.572628,0.917098,0.883457,0.880641,5930869,675445871a2e4d55,ac0ac331e99e3f21
+steel-pipe,gfm_e6_seed7_150ep_lr0.002,E6,"DeformSS2D, spatial offsets only (2 px)",7,1,SGD,0.002,150,trained,150,0.574793,0.912753,0.874734,0.85822,5930869,675445871a2e4d55,ac0ac331e99e3f21
+steel-pipe,gfm_f1_seed1_150ep_lr0.002,F1,DeformSS2D with the official output layer,1,1,SGD,0.002,150,collapsed,25,0.002289,0.008191,0.000375,0.102187,5930839,675445871a2e4d55,3425d899a6eb09bb
+steel-pipe,gfm_f1_seed2_150ep_lr0.002,F1,DeformSS2D with the official output layer,2,1,SGD,0.002,150,collapsed,21,0.002291,0.00665,0.000112,0.136718,5930839,675445871a2e4d55,3425d899a6eb09bb
+steel-pipe,gfm_f1_seed3_150ep_lr0.002,F1,DeformSS2D with the official output layer,3,1,SGD,0.002,150,collapsed,15,0.002365,0.007311,0.000422,0.099004,5930839,675445871a2e4d55,3425d899a6eb09bb
+steel-pipe,gfm_f1_seed4_150ep_lr0.002,F1,DeformSS2D with the official output layer,4,1,SGD,0.002,150,collapsed,141,0.002321,0.004451,9.7e-05,0.085046,5930839,675445871a2e4d55,3425d899a6eb09bb
+steel-pipe,gfm_f1_seed5_150ep_lr0.002,F1,DeformSS2D with the official output layer,5,1,SGD,0.002,150,collapsed,68,0.008122,0.014152,0.026058,0.042656,5930839,675445871a2e4d55,3425d899a6eb09bb
+steel-pipe,gfm_f1_seed6_150ep_lr0.002,F1,DeformSS2D with the official output layer,6,1,SGD,0.002,150,collapsed,37,0.001844,0.00312,0.000436,0.093723,5930839,675445871a2e4d55,3425d899a6eb09bb
+steel-pipe,gfm_f1_seed7_150ep_lr0.002,F1,DeformSS2D with the official output layer,7,1,SGD,0.002,150,collapsed,94,0.002954,0.00424,0.007728,0.033446,5930839,675445871a2e4d55,3425d899a6eb09bb
+steel-pipe,gfm_g1_seed1_150ep_lr0.002,G1,Official DefMamba scan,1,1,SGD,0.002,150,trained,145,0.588353,0.909444,0.859252,0.90039,6117316,675445871a2e4d55,d134ba47d2ae88c6
+steel-pipe,gfm_g1_seed2_150ep_lr0.002,G1,Official DefMamba scan,2,1,SGD,0.002,150,trained,150,0.597418,0.938049,0.875142,0.888406,6117316,675445871a2e4d55,d134ba47d2ae88c6
+steel-pipe,gfm_g1_seed3_150ep_lr0.002,G1,Official DefMamba scan,3,1,SGD,0.002,150,trained,149,0.594423,0.925979,0.886571,0.880237,6117316,675445871a2e4d55,d134ba47d2ae88c6
+steel-pipe,gfm_g1_seed4_150ep_lr0.002,G1,Official DefMamba scan,4,1,SGD,0.002,150,trained,150,0.58346,0.933211,0.886421,0.899882,6117316,675445871a2e4d55,d134ba47d2ae88c6
+steel-pipe,gfm_g1_seed5_150ep_lr0.002,G1,Official DefMamba scan,5,1,SGD,0.002,150,trained,149,0.602957,0.929058,0.883691,0.881386,6117316,675445871a2e4d55,d134ba47d2ae88c6
+steel-pipe,gfm_g1_seed6_150ep_lr0.002,G1,Official DefMamba scan,6,1,SGD,0.002,150,trained,148,0.583437,0.921769,0.855557,0.869739,6117316,675445871a2e4d55,d134ba47d2ae88c6
+steel-pipe,gfm_g1_seed7_150ep_lr0.002,G1,Official DefMamba scan,7,1,SGD,0.002,150,trained,150,0.573355,0.919585,0.893186,0.855848,6117316,675445871a2e4d55,d134ba47d2ae88c6
+steel-pipe,gfm_g1_seed1_150ep_lr0.005,G1,Official DefMamba scan,1,1,SGD,0.005,150,trained,149,0.658551,0.969348,0.961418,0.933366,6117316,675445871a2e4d55,d134ba47d2ae88c6
+steel-pipe,gfm_g1_seed2_150ep_lr0.005,G1,Official DefMamba scan,2,1,SGD,0.005,150,trained,148,0.658812,0.972432,0.954453,0.933437,6117316,675445871a2e4d55,d134ba47d2ae88c6
+steel-pipe,gfm_g1_seed3_150ep_lr0.005,G1,Official DefMamba scan,3,1,SGD,0.005,150,trained,150,0.647023,0.971822,0.957891,0.942467,6117316,675445871a2e4d55,d134ba47d2ae88c6
+steel-pipe,gfm_g1_seed4_150ep_lr0.005,G1,Official DefMamba scan,4,1,SGD,0.005,150,trained,150,0.656149,0.971758,0.951222,0.925285,6117316,675445871a2e4d55,d134ba47d2ae88c6
+steel-pipe,gfm_g1_seed5_150ep_lr0.005,G1,Official DefMamba scan,5,1,SGD,0.005,150,trained,150,0.645723,0.973568,0.950546,0.945203,6117316,675445871a2e4d55,d134ba47d2ae88c6
+steel-pipe,gfm_g1_seed6_150ep_lr0.005,G1,Official DefMamba scan,6,1,SGD,0.005,150,trained,148,0.64564,0.972357,0.942835,0.939854,6117316,675445871a2e4d55,d134ba47d2ae88c6
+steel-pipe,gfm_g1_seed7_150ep_lr0.005,G1,Official DefMamba scan,7,1,SGD,0.005,150,trained,149,0.655825,0.969169,0.946389,0.935052,6117316,675445871a2e4d55,d134ba47d2ae88c6
+steel-pipe,gfm_g1_seed1_150ep_lr0.01,G1,Official DefMamba scan,1,1,SGD,0.01,150,trained,150,0.678108,0.975631,0.95341,0.949831,6117316,675445871a2e4d55,d134ba47d2ae88c6
+steel-pipe,gfm_g1_seed2_150ep_lr0.01,G1,Official DefMamba scan,2,1,SGD,0.01,150,trained,149,0.672048,0.979393,0.945912,0.961399,6117316,675445871a2e4d55,d134ba47d2ae88c6
+steel-pipe,gfm_g1_seed3_150ep_lr0.01,G1,Official DefMamba scan,3,1,SGD,0.01,150,trained,150,0.685906,0.981541,0.944459,0.958088,6117316,675445871a2e4d55,d134ba47d2ae88c6
+steel-pipe,gfm_g1_seed4_150ep_lr0.01,G1,Official DefMamba scan,4,1,SGD,0.01,150,trained,150,0.672415,0.98108,0.951685,0.952233,6117316,675445871a2e4d55,d134ba47d2ae88c6
+steel-pipe,gfm_g1_seed5_150ep_lr0.01,G1,Official DefMamba scan,5,1,SGD,0.01,150,trained,150,0.676231,0.979693,0.948864,0.956366,6117316,675445871a2e4d55,d134ba47d2ae88c6
+steel-pipe,gfm_g1_seed6_150ep_lr0.01,G1,Official DefMamba scan,6,1,SGD,0.01,150,trained,150,0.663349,0.971158,0.931158,0.955364,6117316,675445871a2e4d55,d134ba47d2ae88c6
+steel-pipe,gfm_g1_seed7_150ep_lr0.01,G1,Official DefMamba scan,7,1,SGD,0.01,150,trained,148,0.681207,0.977638,0.934412,0.968375,6117316,675445871a2e4d55,d134ba47d2ae88c6
+steel-pipe,gfm_neckonly_seed1_150ep_lr0.002,NeckOnly,"DeformSS2D, neck only",1,1,SGD,0.002,150,trained,146,0.558606,0.901514,0.875162,0.869733,5965577,675445871a2e4d55,708d3bb5777b013e
+steel-pipe,gfm_neckonly_seed2_150ep_lr0.002,NeckOnly,"DeformSS2D, neck only",2,1,SGD,0.002,150,trained,150,0.584535,0.917197,0.866247,0.893735,5965577,675445871a2e4d55,708d3bb5777b013e
+steel-pipe,gfm_neckonly_seed3_150ep_lr0.002,NeckOnly,"DeformSS2D, neck only",3,1,SGD,0.002,150,trained,149,0.590196,0.921347,0.876718,0.895499,5965577,675445871a2e4d55,708d3bb5777b013e
+steel-pipe,gfm_neckonly_seed4_150ep_lr0.002,NeckOnly,"DeformSS2D, neck only",4,1,SGD,0.002,150,trained,150,0.564356,0.908277,0.845533,0.889856,5965577,675445871a2e4d55,708d3bb5777b013e
+steel-pipe,gfm_neckonly_seed5_150ep_lr0.002,NeckOnly,"DeformSS2D, neck only",5,1,SGD,0.002,150,trained,150,0.473557,0.823579,0.802368,0.774873,5965577,675445871a2e4d55,708d3bb5777b013e
+steel-pipe,gfm_neckonly_seed6_150ep_lr0.002,NeckOnly,"DeformSS2D, neck only",6,1,SGD,0.002,150,trained,146,0.54931,0.891039,0.824742,0.870197,5965577,675445871a2e4d55,708d3bb5777b013e
+steel-pipe,gfm_neckonly_seed7_150ep_lr0.002,NeckOnly,"DeformSS2D, neck only",7,1,SGD,0.002,150,trained,148,0.554534,0.903305,0.846399,0.882091,5965577,675445871a2e4d55,708d3bb5777b013e
+steel-pipe,gfm_p1_seed1_150ep_lr0.002,P1,"DeformSS2D (initial reimplementation), full",1,1,SGD,0.002,150,trained,150,0.533875,0.877416,0.833469,0.843366,5930869,675445871a2e4d55,9c73c5fb30d5e9f2
+steel-pipe,gfm_p1_seed2_150ep_lr0.002,P1,"DeformSS2D (initial reimplementation), full",2,1,SGD,0.002,150,trained,150,0.560881,0.906255,0.849598,0.852294,5930869,675445871a2e4d55,9c73c5fb30d5e9f2
+steel-pipe,gfm_p1_seed3_150ep_lr0.002,P1,"DeformSS2D (initial reimplementation), full",3,1,SGD,0.002,150,trained,149,0.547973,0.884381,0.819089,0.88953,5930869,675445871a2e4d55,9c73c5fb30d5e9f2
+steel-pipe,gfm_p1_seed4_150ep_lr0.002,P1,"DeformSS2D (initial reimplementation), full",4,1,SGD,0.002,150,collapsed,148,0.435329,0.765661,0.784396,0.709408,5930869,675445871a2e4d55,9c73c5fb30d5e9f2
+steel-pipe,gfm_p1_seed5_150ep_lr0.002,P1,"DeformSS2D (initial reimplementation), full",5,1,SGD,0.002,150,trained,150,0.595587,0.934459,0.903824,0.89353,5930869,675445871a2e4d55,9c73c5fb30d5e9f2
+steel-pipe,gfm_p1_seed6_150ep_lr0.002,P1,"DeformSS2D (initial reimplementation), full",6,1,SGD,0.002,150,trained,150,0.57118,0.913374,0.862139,0.866426,5930869,675445871a2e4d55,9c73c5fb30d5e9f2
+steel-pipe,gfm_p1_seed7_150ep_lr0.002,P1,"DeformSS2D (initial reimplementation), full",7,1,SGD,0.002,150,collapsed,146,0.391216,0.731246,0.745235,0.658276,5930869,675445871a2e4d55,9c73c5fb30d5e9f2
+steel-pipe,gfm_p1_seed1_150ep_lr0.002_ulang2,P1,"DeformSS2D (initial reimplementation), full",1,2,SGD,0.002,150,trained,150,0.563113,0.897733,0.873235,0.837267,5930869,675445871a2e4d55,9c73c5fb30d5e9f2
+steel-pipe,gfm_p1_seed1_150ep_lr0.002_ulang3,P1,"DeformSS2D (initial reimplementation), full",1,3,SGD,0.002,150,trained,148,0.553735,0.885111,0.821222,0.863915,5930869,675445871a2e4d55,9c73c5fb30d5e9f2
+steel-pipe,gfm_p1_seed1_150ep_lr0.005,P1,"DeformSS2D (initial reimplementation), full",1,1,SGD,0.005,150,collapsed,7,0.062466,0.13459,0.641068,0.139963,5930869,675445871a2e4d55,9c73c5fb30d5e9f2
+steel-pipe,gfm_p1_seed2_150ep_lr0.005,P1,"DeformSS2D (initial reimplementation), full",2,1,SGD,0.005,150,collapsed,10,0.01566,0.068351,0.009925,0.14418,5930869,675445871a2e4d55,9c73c5fb30d5e9f2
+steel-pipe,gfm_p1_seed3_150ep_lr0.005,P1,"DeformSS2D (initial reimplementation), full",3,1,SGD,0.005,150,trained,149,0.636666,0.934573,0.900054,0.889604,5930869,675445871a2e4d55,9c73c5fb30d5e9f2
+steel-pipe,gfm_p1_seed4_150ep_lr0.005,P1,"DeformSS2D (initial reimplementation), full",4,1,SGD,0.005,150,trained,148,0.639497,0.956994,0.933969,0.916001,5930869,675445871a2e4d55,9c73c5fb30d5e9f2
+steel-pipe,gfm_p1_seed5_150ep_lr0.005,P1,"DeformSS2D (initial reimplementation), full",5,1,SGD,0.005,150,collapsed,31,0.435774,0.809983,0.749069,0.76725,5930869,675445871a2e4d55,9c73c5fb30d5e9f2
+steel-pipe,gfm_p1_seed6_150ep_lr0.005,P1,"DeformSS2D (initial reimplementation), full",6,1,SGD,0.005,150,collapsed,14,0.240076,0.550161,0.768619,0.429391,5930869,675445871a2e4d55,9c73c5fb30d5e9f2
+steel-pipe,gfm_p1_seed7_150ep_lr0.005,P1,"DeformSS2D (initial reimplementation), full",7,1,SGD,0.005,150,trained,150,0.65213,0.96177,0.938472,0.932939,5930869,675445871a2e4d55,9c73c5fb30d5e9f2
+steel-pipe,gfm_p1_seed1_150ep_lr0.01,P1,"DeformSS2D (initial reimplementation), full",1,1,SGD,0.01,150,collapsed,9,0.112708,0.258699,0.677519,0.204565,5930869,675445871a2e4d55,9c73c5fb30d5e9f2
+steel-pipe,gfm_p1_seed2_150ep_lr0.01,P1,"DeformSS2D (initial reimplementation), full",2,1,SGD,0.01,150,collapsed,150,0.0,0.0,0.0,0.0,5930869,675445871a2e4d55,9c73c5fb30d5e9f2
+steel-pipe,gfm_p1_seed3_150ep_lr0.01,P1,"DeformSS2D (initial reimplementation), full",3,1,SGD,0.01,150,collapsed,59,0.501557,0.861955,0.771997,0.875027,5930869,675445871a2e4d55,9c73c5fb30d5e9f2
+steel-pipe,gfm_p1_seed4_150ep_lr0.01,P1,"DeformSS2D (initial reimplementation), full",4,1,SGD,0.01,150,collapsed,53,0.54598,0.894468,0.881961,0.782164,5930869,675445871a2e4d55,9c73c5fb30d5e9f2
+steel-pipe,gfm_p1_seed5_150ep_lr0.01,P1,"DeformSS2D (initial reimplementation), full",5,1,SGD,0.01,150,collapsed,22,0.339279,0.677214,0.698005,0.637771,5930869,675445871a2e4d55,9c73c5fb30d5e9f2
+steel-pipe,gfm_p1_seed6_150ep_lr0.01,P1,"DeformSS2D (initial reimplementation), full",6,1,SGD,0.01,150,collapsed,150,0.0,0.0,0.0,0.0,5930869,675445871a2e4d55,9c73c5fb30d5e9f2
+steel-pipe,gfm_p1_seed7_150ep_lr0.01,P1,"DeformSS2D (initial reimplementation), full",7,1,SGD,0.01,150,collapsed,5,0.041555,0.089915,0.140594,0.095663,5930869,675445871a2e4d55,9c73c5fb30d5e9f2
+swrd_windows,v4m_b2_seed1_150ep_lr0.002_nocache,B2,SS2D baseline,1,1,SGD,0.002,150,trained,150,0.31714,0.588315,0.620361,0.528753,5986912,675445871a2e4d55,c8d26b4270ee2130
+swrd_windows,v4m_b2_seed2_150ep_lr0.002_nocache,B2,SS2D baseline,2,1,SGD,0.002,150,trained,149,0.314427,0.586595,0.634516,0.529038,5986912,675445871a2e4d55,c8d26b4270ee2130
+swrd_windows,v4m_b2_seed3_150ep_lr0.002_nocache,B2,SS2D baseline,3,1,SGD,0.002,150,trained,150,0.321909,0.590751,0.59762,0.563069,5986912,675445871a2e4d55,c8d26b4270ee2130
+swrd_windows,v4m_b2_seed4_150ep_lr0.002_nocache,B2,SS2D baseline,4,1,SGD,0.002,150,trained,150,0.309542,0.576567,0.569321,0.563838,5986912,675445871a2e4d55,c8d26b4270ee2130
+swrd_windows,v4m_b2_seed5_150ep_lr0.002_nocache,B2,SS2D baseline,5,1,SGD,0.002,150,trained,150,0.319794,0.6001,0.580031,0.575676,5986912,675445871a2e4d55,c8d26b4270ee2130
+swrd_windows,v4m_b2_seed6_150ep_lr0.002_nocache,B2,SS2D baseline,6,1,SGD,0.002,150,trained,150,0.30187,0.569141,0.59139,0.55366,5986912,675445871a2e4d55,c8d26b4270ee2130
+swrd_windows,v4m_b2_seed7_150ep_lr0.002_nocache,B2,SS2D baseline,7,1,SGD,0.002,150,trained,150,0.316555,0.591935,0.612038,0.561723,5986912,675445871a2e4d55,c8d26b4270ee2130
+swrd_windows,v4m_b2_seed1_150ep_lr0.01_nocache,B2,SS2D baseline,1,1,SGD,0.01,150,trained,150,0.353677,0.618231,0.614267,0.558435,5986912,675445871a2e4d55,c8d26b4270ee2130
+swrd_windows,v4m_g1_seed1_150ep_lr0.002_nocache,G1,Official DefMamba scan,1,1,SGD,0.002,150,trained,145,0.309115,0.583984,0.564093,0.569744,6117316,675445871a2e4d55,d134ba47d2ae88c6
+swrd_windows,v4m_g1_seed2_150ep_lr0.002_nocache,G1,Official DefMamba scan,2,1,SGD,0.002,150,trained,149,0.325363,0.607147,0.636794,0.569508,6117316,675445871a2e4d55,d134ba47d2ae88c6
+swrd_windows,v4m_g1_seed3_150ep_lr0.002_nocache,G1,Official DefMamba scan,3,1,SGD,0.002,150,trained,150,0.311188,0.578591,0.597283,0.54061,6117316,675445871a2e4d55,d134ba47d2ae88c6
+swrd_windows,v4m_g1_seed4_150ep_lr0.002_nocache,G1,Official DefMamba scan,4,1,SGD,0.002,150,trained,147,0.31449,0.578104,0.621666,0.507137,6117316,675445871a2e4d55,d134ba47d2ae88c6
+swrd_windows,v4m_g1_seed5_150ep_lr0.002_nocache,G1,Official DefMamba scan,5,1,SGD,0.002,150,trained,143,0.316644,0.582603,0.586389,0.552676,6117316,675445871a2e4d55,d134ba47d2ae88c6
+swrd_windows,v4m_g1_seed6_150ep_lr0.002_nocache,G1,Official DefMamba scan,6,1,SGD,0.002,150,trained,147,0.309708,0.587794,0.617303,0.539837,6117316,675445871a2e4d55,d134ba47d2ae88c6
+swrd_windows,v4m_g1_seed7_150ep_lr0.002_nocache,G1,Official DefMamba scan,7,1,SGD,0.002,150,trained,150,0.29805,0.567059,0.574766,0.522637,6117316,675445871a2e4d55,d134ba47d2ae88c6
+swrd_windows,v4m_p1_seed1_150ep_lr0.002_nocache,P1,"DeformSS2D (initial reimplementation), full",1,1,SGD,0.002,150,trained,150,0.297043,0.563305,0.566017,0.529385,5930869,675445871a2e4d55,9c73c5fb30d5e9f2
+swrd_windows,v4m_p1_seed2_150ep_lr0.002_nocache,P1,"DeformSS2D (initial reimplementation), full",2,1,SGD,0.002,150,trained,150,0.27467,0.533841,0.536049,0.505736,5930869,675445871a2e4d55,9c73c5fb30d5e9f2
+swrd_windows,v4m_p1_seed3_150ep_lr0.002_nocache,P1,"DeformSS2D (initial reimplementation), full",3,1,SGD,0.002,150,trained,150,0.30734,0.580295,0.625698,0.536874,5930869,675445871a2e4d55,9c73c5fb30d5e9f2
+swrd_windows,v4m_p1_seed4_150ep_lr0.002_nocache,P1,"DeformSS2D (initial reimplementation), full",4,1,SGD,0.002,150,trained,150,0.296461,0.567869,0.596958,0.522613,5930869,675445871a2e4d55,9c73c5fb30d5e9f2
+swrd_windows,v4m_p1_seed5_150ep_lr0.002_nocache,P1,"DeformSS2D (initial reimplementation), full",5,1,SGD,0.002,150,trained,150,0.291505,0.558848,0.600935,0.528604,5930869,675445871a2e4d55,9c73c5fb30d5e9f2
+swrd_windows,v4m_p1_seed6_150ep_lr0.002_nocache,P1,"DeformSS2D (initial reimplementation), full",6,1,SGD,0.002,150,trained,68,0.234664,0.460366,0.527975,0.445755,5930869,675445871a2e4d55,9c73c5fb30d5e9f2
+swrd_windows,v4m_p1_seed7_150ep_lr0.002_nocache,P1,"DeformSS2D (initial reimplementation), full",7,1,SGD,0.002,150,trained,148,0.292615,0.559539,0.577656,0.53001,5930869,675445871a2e4d55,9c73c5fb30d5e9f2

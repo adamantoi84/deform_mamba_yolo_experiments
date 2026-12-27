@@ -1,0 +1,627 @@
+{
+ "dibuat": "2026-10-25T07:36:34+00:00",
+ "split": "val",
+ "seed": 2026,
+ "imgsz": 640,
+ "zoom_faktor": 3.0,
+ "zoom_min_in": 64,
+ "steel_root": "/kaggle/input/datasets/benyxu/dsf-yolo-steel-tube-dataset/steel-tube-dataset-all/yolo",
+ "swrd_root": "benyxu/swrd-v4-balance (_acak)",
+ "steel_names": [
+  "air-hole",
+  "bite-edge",
+  "broken-arc",
+  "crack",
+  "hollow-bead",
+  "overlap",
+  "slag-inclusion",
+  "unfused"
+ ],
+ "swrd_names": {
+  "0": "porosity",
+  "1": "inclusion",
+  "2": "crack",
+  "3": "undercut",
+  "4": "lack of fusion",
+  "5": "lack of penetration"
+ },
+ "aturan": "kandidat = semua citra split ini yang memuat kelas tsb., diurutkan acak dgn seed; penulis memilih dari urutan itu",
+ "pilihan": [
+  {
+   "id": "SP-air-hole-003",
+   "dataset": "steel-pipe",
+   "kelas": "air-hole",
+   "class_id": 0,
+   "rank_acak": 3,
+   "pool": 406,
+   "file": "air-hole10-236.jpg",
+   "sha256": "253e82e425f00cf3a7e4b10b378b2226e7a1d3a32fd042deff894347305c9399",
+   "W": 1182,
+   "H": 817,
+   "kotak_zoom": {
+    "idx": 0,
+    "x1": 499.0,
+    "y1": 296.0,
+    "x2": 520.0,
+    "y2": 313.0,
+    "w_in": 11.371,
+    "h_in": 9.205,
+    "ar": 1.235,
+    "sisi": 10.23,
+    "tepi": false
+   },
+   "jendela_zoom_x0_y0_w_h": [
+    450.4,
+    245.4,
+    118.2,
+    118.2
+   ],
+   "semua_kotak": [
+    {
+     "kelas": "air-hole",
+     "x1": 678.0,
+     "y1": 463.0,
+     "x2": 696.0,
+     "y2": 479.0
+    },
+    {
+     "kelas": "air-hole",
+     "x1": 499.0,
+     "y1": 296.0,
+     "x2": 520.0,
+     "y2": 313.0
+    },
+    {
+     "kelas": "air-hole",
+     "x1": 241.0,
+     "y1": 40.0,
+     "x2": 261.0,
+     "y2": 56.0
+    }
+   ]
+  },
+  {
+   "id": "SP-bite-edge-001",
+   "dataset": "steel-pipe",
+   "kelas": "bite-edge",
+   "class_id": 1,
+   "rank_acak": 1,
+   "pool": 8,
+   "file": "bite-edge2-19.jpg",
+   "sha256": "7cb0f6d83ff22d5c59d58e29defe3bb39ffea5c5d24e41bec6a153aa60214454",
+   "W": 958,
+   "H": 653,
+   "kotak_zoom": {
+    "idx": 0,
+    "x1": 587.0,
+    "y1": 285.0,
+    "x2": 672.0,
+    "y2": 326.0,
+    "w_in": 56.785,
+    "h_in": 27.39,
+    "ar": 2.073,
+    "sisi": 39.438,
+    "tepi": false
+   },
+   "jendela_zoom_x0_y0_w_h": [
+    502.0,
+    178.0,
+    255.0,
+    255.0
+   ],
+   "semua_kotak": [
+    {
+     "kelas": "bite-edge",
+     "x1": 587.0,
+     "y1": 285.0,
+     "x2": 672.0,
+     "y2": 326.0
+    }
+   ]
+  },
+  {
+   "id": "SP-broken-arc-003",
+   "dataset": "steel-pipe",
+   "kelas": "broken-arc",
+   "class_id": 2,
+   "rank_acak": 3,
+   "pool": 74,
+   "file": "broken-arc1-61.jpg",
+   "sha256": "f9a12f623d58c4bb7e0254b322453b4e4cac4729e964df47fa2344f7c63d472b",
+   "W": 958,
+   "H": 653,
+   "kotak_zoom": {
+    "idx": 0,
+    "x1": 139.0,
+    "y1": 136.0,
+    "x2": 444.0,
+    "y2": 229.0,
+    "w_in": 203.758,
+    "h_in": 62.129,
+    "ar": 3.28,
+    "sisi": 112.514,
+    "tepi": false
+   },
+   "jendela_zoom_x0_y0_w_h": [
+    0.0,
+    0.0,
+    958.0,
+    653.0
+   ],
+   "semua_kotak": [
+    {
+     "kelas": "broken-arc",
+     "x1": 139.0,
+     "y1": 136.0,
+     "x2": 444.0,
+     "y2": 229.0
+    }
+   ]
+  },
+  {
+   "id": "SP-crack-001",
+   "dataset": "steel-pipe",
+   "kelas": "crack",
+   "class_id": 3,
+   "rank_acak": 1,
+   "pool": 23,
+   "file": "crack062.jpg",
+   "sha256": "7e16893503cd71422cb12dfb5461df4e3feba1e86dd6de2a0574eb664bd3eee8",
+   "W": 958,
+   "H": 653,
+   "kotak_zoom": {
+    "idx": 0,
+    "x1": 455.0,
+    "y1": 294.0,
+    "x2": 533.0,
+    "y2": 386.0,
+    "w_in": 52.109,
+    "h_in": 61.461,
+    "ar": 1.179,
+    "sisi": 56.592,
+    "tepi": false
+   },
+   "jendela_zoom_x0_y0_w_h": [
+    356.0,
+    202.0,
+    276.0,
+    276.0
+   ],
+   "semua_kotak": [
+    {
+     "kelas": "crack",
+     "x1": 455.0,
+     "y1": 294.0,
+     "x2": 533.0,
+     "y2": 386.0
+    }
+   ]
+  },
+  {
+   "id": "SP-hollow-bead-003",
+   "dataset": "steel-pipe",
+   "kelas": "hollow-bead",
+   "class_id": 4,
+   "rank_acak": 3,
+   "pool": 43,
+   "file": "air-hole4(hollow-bead)-096.jpg",
+   "sha256": "986d675f0fd68ce05b404a821bb198970f01efe7d4f035640050e3213fe8c522",
+   "W": 1182,
+   "H": 820,
+   "kotak_zoom": {
+    "idx": 0,
+    "x1": 589.0,
+    "y1": 739.0,
+    "x2": 650.0,
+    "y2": 784.0,
+    "w_in": 33.029,
+    "h_in": 24.365,
+    "ar": 1.356,
+    "sisi": 28.368,
+    "tepi": false
+   },
+   "jendela_zoom_x0_y0_w_h": [
+    528.0,
+    637.0,
+    183.0,
+    183.0
+   ],
+   "semua_kotak": [
+    {
+     "kelas": "air-hole",
+     "x1": 171.0,
+     "y1": 338.0,
+     "x2": 187.0,
+     "y2": 352.0
+    },
+    {
+     "kelas": "air-hole",
+     "x1": 229.0,
+     "y1": 392.0,
+     "x2": 244.0,
+     "y2": 405.0
+    },
+    {
+     "kelas": "air-hole",
+     "x1": 207.0,
+     "y1": 372.0,
+     "x2": 222.0,
+     "y2": 385.0
+    },
+    {
+     "kelas": "air-hole",
+     "x1": 307.0,
+     "y1": 463.0,
+     "x2": 322.0,
+     "y2": 477.0
+    },
+    {
+     "kelas": "air-hole",
+     "x1": 326.0,
+     "y1": 479.0,
+     "x2": 341.0,
+     "y2": 494.0
+    },
+    {
+     "kelas": "air-hole",
+     "x1": 392.0,
+     "y1": 543.0,
+     "x2": 406.0,
+     "y2": 555.0
+    },
+    {
+     "kelas": "hollow-bead",
+     "x1": 589.0,
+     "y1": 739.0,
+     "x2": 650.0,
+     "y2": 784.0
+    },
+    {
+     "kelas": "air-hole",
+     "x1": 659.0,
+     "y1": 798.0,
+     "x2": 678.0,
+     "y2": 816.0
+    }
+   ]
+  },
+  {
+   "id": "SP-overlap-003",
+   "dataset": "steel-pipe",
+   "kelas": "overlap",
+   "class_id": 5,
+   "rank_acak": 3,
+   "pool": 40,
+   "file": "overlap088.jpg",
+   "sha256": "1d81c9af547e3467039fd66cef1f7bfe644ccf4bcddb40fe1261060caec9903e",
+   "W": 958,
+   "H": 653,
+   "kotak_zoom": {
+    "idx": 0,
+    "x1": 368.0,
+    "y1": 336.0,
+    "x2": 435.0,
+    "y2": 385.0,
+    "w_in": 44.76,
+    "h_in": 32.735,
+    "ar": 1.367,
+    "sisi": 38.278,
+    "tepi": false
+   },
+   "jendela_zoom_x0_y0_w_h": [
+    301.0,
+    260.0,
+    201.0,
+    201.0
+   ],
+   "semua_kotak": [
+    {
+     "kelas": "overlap",
+     "x1": 368.0,
+     "y1": 336.0,
+     "x2": 435.0,
+     "y2": 385.0
+    }
+   ]
+  },
+  {
+   "id": "SP-slag-inclusion-003",
+   "dataset": "steel-pipe",
+   "kelas": "slag-inclusion",
+   "class_id": 6,
+   "rank_acak": 3,
+   "pool": 27,
+   "file": "air-hole9(slag-inclusion)-273.jpg",
+   "sha256": "60d063939506eab79d88adcba98387c476a3b4c5b051e6f8dcbde334d1b880d0",
+   "W": 1180,
+   "H": 813,
+   "kotak_zoom": {
+    "idx": 0,
+    "x1": 746.0,
+    "y1": 213.0,
+    "x2": 791.0,
+    "y2": 243.0,
+    "w_in": 24.407,
+    "h_in": 16.271,
+    "ar": 1.5,
+    "sisi": 19.928,
+    "tepi": false
+   },
+   "jendela_zoom_x0_y0_w_h": [
+    701.0,
+    160.5,
+    135.0,
+    135.0
+   ],
+   "semua_kotak": [
+    {
+     "kelas": "slag-inclusion",
+     "x1": 746.0,
+     "y1": 213.0,
+     "x2": 791.0,
+     "y2": 243.0
+    }
+   ]
+  },
+  {
+   "id": "SP-unfused-004",
+   "dataset": "steel-pipe",
+   "kelas": "unfused",
+   "class_id": 7,
+   "rank_acak": 4,
+   "pool": 95,
+   "file": "unfused4-20.jpg",
+   "sha256": "d4ea801b21cd220a581c7d8c173136ccffba3d5ab58d0e40b485baef0aa7c7c7",
+   "W": 1182,
+   "H": 817,
+   "kotak_zoom": {
+    "idx": 0,
+    "x1": 251.0,
+    "y1": 80.0,
+    "x2": 521.0,
+    "y2": 308.0,
+    "w_in": 146.193,
+    "h_in": 123.452,
+    "ar": 1.184,
+    "sisi": 134.342,
+    "tepi": false
+   },
+   "jendela_zoom_x0_y0_w_h": [
+    0.0,
+    0.0,
+    810.0,
+    810.0
+   ],
+   "semua_kotak": [
+    {
+     "kelas": "unfused",
+     "x1": 251.0,
+     "y1": 80.0,
+     "x2": 521.0,
+     "y2": 308.0
+    }
+   ]
+  },
+  {
+   "id": "SW4-porosity",
+   "dataset": "SWRD",
+   "kelas": "porosity",
+   "class_id": 0,
+   "file": "A_DJ-RT-20220621-5_x7050_y301.png",
+   "W": 300,
+   "H": 300,
+   "sha256": "55b073df2134aa32e10c0dfbf2d0ca7b235160f31bef9203b0e333c09dbbb562",
+   "pool": 192,
+   "kotak_zoom": {
+    "kelas": "porosity",
+    "x1": 209.00009999999997,
+    "y1": 224.0001,
+    "x2": 239.0001,
+    "y2": 266.00010000000003,
+    "w_in": 64.00000000000006,
+    "h_in": 89.60000000000007,
+    "ar": 1.3999999999999997
+   },
+   "semua_kotak": [
+    {
+     "kelas": "porosity",
+     "x1": 196.00005000000002,
+     "y1": 148.99995,
+     "x2": 211.99995,
+     "y2": 166.00005000000002
+    },
+    {
+     "kelas": "porosity",
+     "x1": 202.00005,
+     "y1": 167.99999999999997,
+     "x2": 231.00015,
+     "y2": 186.0
+    },
+    {
+     "kelas": "porosity",
+     "x1": 194.99999999999997,
+     "y1": 189.00015,
+     "x2": 228.0,
+     "y2": 211.00005000000002
+    },
+    {
+     "kelas": "porosity",
+     "x1": 231.99989999999997,
+     "y1": 223.99995,
+     "x2": 252.9999,
+     "y2": 250.00005000000002
+    },
+    {
+     "kelas": "porosity",
+     "x1": 209.00009999999997,
+     "y1": 224.0001,
+     "x2": 239.0001,
+     "y2": 266.00010000000003
+    }
+   ],
+   "rank_acak": 7
+  },
+  {
+   "id": "SW4-inclusion",
+   "dataset": "SWRD",
+   "kelas": "inclusion",
+   "class_id": 1,
+   "file": "A_DJ-RT-20230714-10_x6600_y150.png",
+   "W": 300,
+   "H": 300,
+   "sha256": "cdea8851fb473cd5ddee889ac4a24532f4ce56a3cc3c3f15ad0208173905c669",
+   "pool": 94,
+   "kotak_zoom": {
+    "kelas": "inclusion",
+    "x1": 140.99985,
+    "y1": 210.00015000000002,
+    "x2": 247.99995,
+    "y2": 244.00005,
+    "w_in": 228.26688000000001,
+    "h_in": 72.53311999999993,
+    "ar": 3.1470710207971235
+   },
+   "semua_kotak": [
+    {
+     "kelas": "inclusion",
+     "x1": 140.99985,
+     "y1": 210.00015000000002,
+     "x2": 247.99995,
+     "y2": 244.00005
+    }
+   ],
+   "rank_acak": 1
+  },
+  {
+   "id": "SW4-crack",
+   "dataset": "SWRD",
+   "kelas": "crack",
+   "class_id": 2,
+   "file": "A_DJ-RT-20230714-105_x4920_y329.png",
+   "W": 328,
+   "H": 328,
+   "sha256": "ae4f204a76933d2e9d797722c9fa22c2b1aaed3248b0b7892ec92a698c129096",
+   "pool": 106,
+   "kotak_zoom": {
+    "kelas": "crack",
+    "x1": 0.0,
+    "y1": 208.65211599999998,
+    "x2": 328.0,
+    "y2": 281.999804,
+    "w_in": 640.0,
+    "h_in": 143.11744000000002,
+    "ar": 4.471851928038959
+   },
+   "semua_kotak": [
+    {
+     "kelas": "crack",
+     "x1": 0.0,
+     "y1": 208.65211599999998,
+     "x2": 328.0,
+     "y2": 281.999804
+    }
+   ],
+   "rank_acak": 2
+  },
+  {
+   "id": "SW4-undercut",
+   "dataset": "SWRD",
+   "kelas": "undercut",
+   "class_id": 3,
+   "file": "A_DJ-RT-T-20230921-12_x6480_y433.png",
+   "W": 432,
+   "H": 432,
+   "sha256": "3fc3bbb195ca9f578f9516239cbc85faf306c299b0c4edd2d9c204a467cf9a64",
+   "pool": 84,
+   "kotak_zoom": {
+    "kelas": "undercut",
+    "x1": 0.00021600000000621122,
+    "y1": 292.679136,
+    "x2": 279.000072,
+    "y2": 348.99984,
+    "w_in": 413.33311999999995,
+    "h_in": 83.43807999999996,
+    "ar": 4.953770748320194
+   },
+   "semua_kotak": [
+    {
+     "kelas": "undercut",
+     "x1": 0.00021600000000621122,
+     "y1": 292.679136,
+     "x2": 279.000072,
+     "y2": 348.99984
+    }
+   ],
+   "rank_acak": 8
+  },
+  {
+   "id": "SW4-lack_of_fusion",
+   "dataset": "SWRD",
+   "kelas": "lack of fusion",
+   "class_id": 4,
+   "file": "A_DJ-RT-20230720-67_x1764_y98.png",
+   "W": 197,
+   "H": 197,
+   "sha256": "947641eafe4f45acfc082f1695d5e69eea1047c9ee5a516ccb7cdcc874808bfd",
+   "pool": 103,
+   "kotak_zoom": {
+    "kelas": "lack of fusion",
+    "x1": 72.999926,
+    "y1": 51.000049499999996,
+    "x2": 197.0,
+    "y2": 97.0001405,
+    "w_in": 402.84288,
+    "h_in": 149.44192,
+    "ar": 2.6956484499128486
+   },
+   "semua_kotak": [
+    {
+     "kelas": "lack of fusion",
+     "x1": 72.999926,
+     "y1": 51.000049499999996,
+     "x2": 197.0,
+     "y2": 97.0001405
+    }
+   ],
+   "rank_acak": 6
+  },
+  {
+   "id": "SW4-lack_of_penetration",
+   "dataset": "SWRD",
+   "kelas": "lack of penetration",
+   "class_id": 5,
+   "file": "A_DJ-RT-20230721-69_x6624_y96.png",
+   "W": 193,
+   "H": 193,
+   "sha256": "3a7192649a0c78ff86f3130e4438e91d413a5392f6996905289ee8bc1a8e0679",
+   "pool": 119,
+   "kotak_zoom": {
+    "kelas": "lack of penetration",
+    "x1": 0.0,
+    "y1": 68.4732155,
+    "x2": 193.0,
+    "y2": 105.99994249999999,
+    "w_in": 640.0,
+    "h_in": 124.44095999999998,
+    "ar": 5.143001146889257
+   },
+   "semua_kotak": [
+    {
+     "kelas": "porosity",
+     "x1": 66.000017,
+     "y1": 73.99996349999999,
+     "x2": 131.000101,
+     "y2": 108.9999345
+    },
+    {
+     "kelas": "lack of penetration",
+     "x1": 0.0,
+     "y1": 68.4732155,
+     "x2": 193.0,
+     "y2": 105.99994249999999
+    }
+   ],
+   "rank_acak": 7
+  }
+ ]
+}

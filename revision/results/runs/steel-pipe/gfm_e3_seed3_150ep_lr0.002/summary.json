@@ -1,0 +1,167 @@
+{
+  "run": "gfm_e3_seed3_150ep_lr0.002",
+  "model": "E3",
+  "seed": 3,
+  "run_mode": "d1",
+  "ulang": 1,
+  "config": "DeMamba-YOLO-T-d1-e3.yaml",
+  "status": "selesai",
+  "amp_efektif": true,
+  "optimizer": "SGD",
+  "lr0": 0.002,
+  "cache": true,
+  "epochs": 150,
+  "env": {
+    "platform": "molab",
+    "repo_commit": "51f7be9bd5ab907b6f7d2c91bb71ca5a4be063aa",
+    "repo_via": "git",
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "gpu_cap": "sm_120",
+    "kernel": "build (conda-nvidia 12.8, sm_120)",
+    "kernel_uji": "galat_relatif_maks=4.12e-05 bwd_finite=True",
+    "python": "3.13.11",
+    "ultralytics": "8.2.29",
+    "workers": 8,
+    "tf32": [
+      false,
+      false
+    ]
+  },
+  "data": {
+    "url": "https://github.com/huangyebiaoke/steel-pipe-weld-defect-detection/releases/download/1.0/steel-tube-dataset-all.zip",
+    "zip_sha256": "421f882d999995a2357bbd5046534e48ed024bd431e9eeb69c06b268e4aa955e",
+    "tripwire": [
+      "train2021: 2726 citra, 2726 berkas label, 5402 objek",
+      "val2021: 682 citra, 682 berkas label, 1381 objek"
+    ],
+    "sidik_isi": "785ba653afcf960164510c6f46220f817d3d4dbac727e7de10dff63b5fefecdd",
+    "berkas": 6816
+  },
+  "patch": [
+    "OK 1.1",
+    "OK 1.2",
+    "OK 1.3",
+    "OK 1.4",
+    "~ 2.1: skip",
+    "OK NP-1",
+    "OK NP-2",
+    "OK NP-3a",
+    "OK NP-3b",
+    "OK NP-4",
+    "OK D-1",
+    "OK D-2",
+    "OK D-3",
+    "OK D-4a",
+    "OK D-4b",
+    "OK D-4c",
+    "OK D-4d",
+    "OK D-4e",
+    "OK D-5a",
+    "OK D-5b",
+    "OK D-6",
+    "OK 3.1",
+    "OK 3.2",
+    "OK 3.3",
+    "OK 4.1",
+    "OK 4.2",
+    "OK D-T1",
+    "OK D-T2",
+    "OK D-T3",
+    "OK D-O1",
+    "OK D-O2",
+    "OK 5.1",
+    "OK 6.1",
+    "- 7.1 tidak perlu (os.cpu_count() 20 >= 8 worker)"
+  ],
+  "deform_sha256": "675445871a2e4d55400175ef5f6fda83c90ece651bf818e3f54481bc14a6d9aa",
+  "yaml_sha256": "874b23c8f407ab3783ac35a560e21ac605e5ab5ae2788d08b5a6bfe60cf20229",
+  "preflight": {
+    "params": 6215245,
+    "ndef": 10,
+    "noproj": 10,
+    "regresi_p1": [
+      5930869,
+      10,
+      0,
+      10
+    ],
+    "gridfix_uji": {
+      "ref_grid_linspace": true,
+      "path_ref_linspace": true,
+      "offset0_identitas_raster": true
+    },
+    "d1_uji": {
+      "atribut": {
+        "lock_spatial": false,
+        "lock_path": false,
+        "spatial_px": 0.5,
+        "center_path": false,
+        "clamp_path": null,
+        "offset_lr_ratio": null,
+        "offset_warmup_epochs": 0,
+        "offset_frozen": false
+      },
+      "mode": "k5_augment",
+      "uji_bobot_acak": {
+        "indeks": true,
+        "nilai": true,
+        "frozen_identitas": true,
+        "bergeser": 0.898,
+        "spasial_px_maks": 0.5
+      }
+    },
+    "start_method": "spawn",
+    "cpu": 20,
+    "worker_train": 8,
+    "worker_val": 16,
+    "cache_gib": {
+      "train": 2.15,
+      "val": 0.54
+    },
+    "ram_perlu_gib": 38.8,
+    "ram_tersedia_gib": 158.0
+  },
+  "acuan_c_a100": 0.5452,
+  "latih_sesi_ini": {
+    "worker_latih": 8,
+    "cache_dataset": "ram",
+    "citra_di_cache": 2726,
+    "citra_latih": 2726,
+    "buffer_mosaic": 63
+  },
+  "extra_args": {},
+  "d1_spec": {
+    "mode": "k5_augment",
+    "r": 1.7,
+    "proj": false,
+    "scan": {}
+  },
+  "status_latih": "sehat",
+  "loss_nan": false,
+  "rasio_b_ep140": 1.0,
+  "rasio_c_ep140": 1.453,
+  "epoch_tercatat": 150,
+  "epoch_ganda": 0,
+  "cls_loss_ep140": 0.7921,
+  "epoch_terakhir": 150,
+  "epoch_terbaik": 148,
+  "acuan_c_molab": 0.5335,
+  "rasio_c_molab": 1.485,
+  "G5_epoch_val_kolaps": [
+    41,
+    46,
+    53,
+    59,
+    60
+  ],
+  "G5_jumlah": 5,
+  "mAP50_95": 0.45822333995623393,
+  "mAP50": 0.7997445563392886,
+  "precision": 0.7602605115400638,
+  "recall": 0.7504193421106269,
+  "selisih_vs_final_eval": 0.0022142913397075747,
+  "delta_vs_b2_molab": -0.10716850696094654,
+  "delta50_vs_b2_molab": -0.10679787860376733
+}

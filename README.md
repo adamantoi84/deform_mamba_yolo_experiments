@@ -12,6 +12,13 @@ module code in every version that produced a result, the patch that integrates i
 configurations, the notebooks that ran the experiments, the final metrics and training logs of the runs, the analysis
 scripts, and the scripts that build our SWRD split and tiles.
 
+> **Revised version (December 2026).** The folder [`revision/`](revision/README.md) holds everything added for the
+> resubmission, "A Capacity-Matched Evaluation of DefMamba-Style Deformable Scanning in Mamba-YOLO for Radiographic Weld
+> Defect Detection": the official DefMamba module, controls and ablations, 173 further runs with seven seeds per model,
+> latency and memory measurements, notebooks, and the scripts that recompute the reported statistics. The rest of this
+> README describes the material of the original submission, which is unchanged; its table and figure numbers are those
+> of that version.
+
 ## Quick start: reproduce the tables
 
 No GPU, dataset or checkpoint is needed.

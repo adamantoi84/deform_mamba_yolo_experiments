@@ -1,0 +1,10 @@
+dataset,model,seed,ulang,status_latih,deform_sha16,gpu,platform,ckpt_path,class,class_naskah,mAP50_95,mAP50,precision,recall
+steelpipe_gfm_e9_lr0.01,P1,2,1,KOLAPS,675445871a2e4d55,NVIDIA RTX PRO 6000 Blackwell Server Edition,molab,/marimo/p2gf_output/output/gfm_p1_seed2_150ep_lr0.01/weights/best.pt,ALL,ALL,0.0,0.0,0.0,0.0
+steelpipe_gfm_e9_lr0.01,P1,2,1,KOLAPS,675445871a2e4d55,NVIDIA RTX PRO 6000 Blackwell Server Edition,molab,/marimo/p2gf_output/output/gfm_p1_seed2_150ep_lr0.01/weights/best.pt,air-hole,air-hole,0.0,0.0,0.0,0.0
+steelpipe_gfm_e9_lr0.01,P1,2,1,KOLAPS,675445871a2e4d55,NVIDIA RTX PRO 6000 Blackwell Server Edition,molab,/marimo/p2gf_output/output/gfm_p1_seed2_150ep_lr0.01/weights/best.pt,bite-edge,bite-edge,0.0,0.0,0.0,0.0
+steelpipe_gfm_e9_lr0.01,P1,2,1,KOLAPS,675445871a2e4d55,NVIDIA RTX PRO 6000 Blackwell Server Edition,molab,/marimo/p2gf_output/output/gfm_p1_seed2_150ep_lr0.01/weights/best.pt,broken-arc,broken-arc,0.0,0.0,0.0,0.0
+steelpipe_gfm_e9_lr0.01,P1,2,1,KOLAPS,675445871a2e4d55,NVIDIA RTX PRO 6000 Blackwell Server Edition,molab,/marimo/p2gf_output/output/gfm_p1_seed2_150ep_lr0.01/weights/best.pt,crack,crack,0.0,0.0,0.0,0.0
+steelpipe_gfm_e9_lr0.01,P1,2,1,KOLAPS,675445871a2e4d55,NVIDIA RTX PRO 6000 Blackwell Server Edition,molab,/marimo/p2gf_output/output/gfm_p1_seed2_150ep_lr0.01/weights/best.pt,dense-gas-hole,hollow-bead,0.0,0.0,0.0,0.0
+steelpipe_gfm_e9_lr0.01,P1,2,1,KOLAPS,675445871a2e4d55,NVIDIA RTX PRO 6000 Blackwell Server Edition,molab,/marimo/p2gf_output/output/gfm_p1_seed2_150ep_lr0.01/weights/best.pt,non-fusion,overlap,0.0,0.0,0.0,0.0
+steelpipe_gfm_e9_lr0.01,P1,2,1,KOLAPS,675445871a2e4d55,NVIDIA RTX PRO 6000 Blackwell Server Edition,molab,/marimo/p2gf_output/output/gfm_p1_seed2_150ep_lr0.01/weights/best.pt,slag-inclusion,slag-inclusion,0.0,0.0,0.0,0.0
+steelpipe_gfm_e9_lr0.01,P1,2,1,KOLAPS,675445871a2e4d55,NVIDIA RTX PRO 6000 Blackwell Server Edition,molab,/marimo/p2gf_output/output/gfm_p1_seed2_150ep_lr0.01/weights/best.pt,unfused-hole,unfused,0.0,0.0,0.0,0.0
